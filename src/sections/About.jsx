@@ -65,7 +65,7 @@ export default function About() {
             {/* The Main Image */}
             <div className="relative z-10 overflow-hidden rounded-lg shadow-xl border border-rose-gold/20 aspect-[4/5] sm:aspect-square lg:aspect-[4/5] hover-gold-glow">
               <img
-                src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?q=80&w=800&auto=format&fit=crop"
+                src="/about-studio.jpg"
                 alt="Chhavi Makeover Premium Makeup Studio Interior"
                 className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
               />

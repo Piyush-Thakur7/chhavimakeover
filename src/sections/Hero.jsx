@@ -37,7 +37,7 @@ export default function Hero() {
       id="home" 
       className="relative min-h-screen flex items-center justify-center overflow-hidden bg-cover bg-center"
       style={{
-        backgroundImage: `url('https://images.unsplash.com/photo-1610030469983-98e550d6193c?q=80&w=1920&auto=format&fit=crop')`,
+        backgroundImage: `url('/hero-bg.jpg')`,
         backgroundAttachment: 'fixed',
       }}
     >

@@ -48,49 +48,49 @@ export default function Gallery() {
       id: 1,
       category: 'bridal',
       title: 'Royal Indian Bridal Glow',
-      image: 'https://images.unsplash.com/photo-1610030469983-98e550d6193c?q=80&w=800&auto=format&fit=crop',
+      image: '/service-bridal.jpg',
     },
     {
       id: 2,
       category: 'makeup',
       title: 'Glamorous Eye Artistry',
-      image: 'https://images.unsplash.com/photo-1595777457583-95e059d581b8?q=80&w=800&auto=format&fit=crop',
+      image: '/service-saree.jpg',
     },
     {
       id: 3,
       category: 'hair',
       title: 'Signature Bridal Bun & Curls',
-      image: 'https://images.unsplash.com/photo-1562322140-8baeececf3df?q=80&w=800&auto=format&fit=crop',
+      image: '/service-hair.jpg',
     },
     {
       id: 4,
       category: 'makeup',
       title: 'HD Reception Glam',
-      image: 'https://images.unsplash.com/photo-1512496015851-a90fb38ba796?q=80&w=800&auto=format&fit=crop',
+      image: '/transform-after.jpg',
     },
     {
       id: 5,
       category: 'bridal',
       title: 'Traditional Bridal Mehendi',
-      image: 'https://images.unsplash.com/photo-1605697040924-850d9a6b73de?q=80&w=800&auto=format&fit=crop',
+      image: '/service-mehendi.jpg',
     },
     {
       id: 6,
       category: 'nails',
       title: 'Chrome Gold Gel Nails',
-      image: 'https://images.unsplash.com/photo-1604654894610-df4906b197ae?q=80&w=800&auto=format&fit=crop',
+      image: '/service-nails.jpg',
     },
     {
       id: 7,
       category: 'makeup',
       title: 'Glossy Makeup Styling',
-      image: 'https://images.unsplash.com/photo-1596462502278-27bfdc403348?q=80&w=800&auto=format&fit=crop',
+      image: '/gallery-lip.jpg',
     },
     {
       id: 8,
       category: 'bridal',
       title: 'Gold Kundan Bridal Look',
-      image: 'https://images.unsplash.com/photo-1632345031435-8797b2d58045?q=80&w=800&auto=format&fit=crop',
+      image: '/gallery-gold.jpg',
     },
   ]
 
@@ -153,7 +153,7 @@ export default function Gallery() {
           >
             {/* Before Image (Clean Model Skin) */}
             <img 
-              src="https://images.unsplash.com/photo-1509631179647-0177331693ae?q=80&w=1200&auto=format&fit=crop" 
+              src="/transform-before.jpg" 
               alt="Before Makeover" 
               className="absolute inset-0 w-full h-full object-cover pointer-events-none"
             />
@@ -167,7 +167,7 @@ export default function Gallery() {
               style={{ clipPath: `polygon(${sliderPosition}% 0, 100% 0, 100% 100%, ${sliderPosition}% 100%)` }}
             >
               <img 
-                src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?q=80&w=1200&auto=format&fit=crop" 
+                src="/transform-after.jpg" 
                 alt="After Makeover" 
                 className="absolute inset-0 w-full h-full object-cover pointer-events-none"
                 style={{ width: '100%' }}

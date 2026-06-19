@@ -1,6 +1,6 @@
 import React from 'react'
 import { motion } from 'framer-motion'
-import { Heart, MessageCircle, Link as LinkIcon, Sparkles } from 'lucide-react'
+import { Heart, MessageCircle, Link as LinkIcon, Sparkles, Home, Star } from 'lucide-react'
 
 const Instagram = ({ className, ...props }) => (
   <svg
@@ -28,51 +28,51 @@ export default function InstagramFeed() {
   ]
 
   const highlights = [
-    { title: 'nani ka ghar', image: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=150&auto=format&fit=crop' },
-    { title: 'welcome baby...', image: 'https://images.unsplash.com/photo-1519689680058-324335c77ebe?q=80&w=150&auto=format&fit=crop' },
-    { title: 'Gunnu', image: 'https://images.unsplash.com/photo-1502082553048-f009c37129b9?q=80&w=150&auto=format&fit=crop' },
-    { title: 'Highlights', image: 'https://images.unsplash.com/photo-1610030469983-98e550d6193c?q=80&w=150&auto=format&fit=crop' },
+    { title: 'nani ka ghar', icon: <Home className="h-5 w-5 text-rose-mauve" /> },
+    { title: 'welcome baby...', icon: <Heart className="h-5 w-5 text-rose-mauve" /> },
+    { title: 'Gunnu', icon: <Star className="h-5 w-5 text-rose-mauve" /> },
+    { title: 'Highlights', icon: <Sparkles className="h-5 w-5 text-rose-mauve" /> },
   ]
 
   const posts = [
     {
       id: 1,
-      image: 'https://images.unsplash.com/photo-1610030469983-98e550d6193c?q=80&w=500&auto=format&fit=crop',
+      image: '/service-bridal.jpg',
       likes: '342',
       comments: '28',
       type: 'bridal',
     },
     {
       id: 2,
-      image: 'https://images.unsplash.com/photo-1595777457583-95e059d581b8?q=80&w=500&auto=format&fit=crop',
+      image: '/service-saree.jpg',
       likes: '210',
       comments: '15',
       type: 'makeup',
     },
     {
       id: 3,
-      image: 'https://images.unsplash.com/photo-1632345031435-8797b2d58045?q=80&w=500&auto=format&fit=crop',
+      image: '/gallery-gold.jpg',
       likes: '488',
       comments: '42',
       type: 'bridal',
     },
     {
       id: 4,
-      image: 'https://images.unsplash.com/photo-1512496015851-a90fb38ba796?q=80&w=500&auto=format&fit=crop',
+      image: '/transform-after.jpg',
       likes: '195',
       comments: '11',
       type: 'makeup',
     },
     {
       id: 5,
-      image: 'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?q=80&w=500&auto=format&fit=crop',
+      image: '/about-studio.jpg',
       likes: '302',
       comments: '22',
       type: 'studio',
     },
     {
       id: 6,
-      image: 'https://images.unsplash.com/photo-1596462502278-27bfdc403348?q=80&w=500&auto=format&fit=crop',
+      image: '/gallery-lip.jpg',
       likes: '276',
       comments: '19',
       type: 'cosmetic',
@@ -101,14 +101,12 @@ export default function InstagramFeed() {
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 pb-6 border-b border-rose-gold/15">
             {/* Left: Avatar & Bio */}
             <div className="flex items-center space-x-6">
-              {/* Profile Image Avatar */}
+              {/* Monogram Avatar (Authentic & Premium Brand Initials) */}
               <div className="relative shrink-0">
-                <div className="w-20 h-20 sm:w-24 sm:h-24 rounded-full p-[3px] bg-gradient-to-tr from-rose-gold via-rose-mauve to-deep-berry shadow-md">
-                  <img
-                    src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=150&auto=format&fit=crop"
-                    alt="Madhu Raghav Chhavi Makeover Profile"
-                    className="w-full h-full object-cover rounded-full border border-white"
-                  />
+                <div className="w-20 h-20 sm:w-24 sm:h-24 rounded-full p-[3px] bg-gradient-to-tr from-rose-gold via-rose-mauve to-deep-berry shadow-md flex items-center justify-center">
+                  <div className="w-full h-full rounded-full border border-white bg-gradient-to-br from-rose-gold to-rose-mauve flex items-center justify-center">
+                    <span className="font-heading text-2xl sm:text-3xl font-bold text-white tracking-wider">MR</span>
+                  </div>
                 </div>
                 <div className="absolute -bottom-1 -right-1 bg-deep-berry border-2 border-white rounded-full p-1.5 text-white">
                   <Instagram className="h-3 w-3" />
@@ -169,12 +167,10 @@ export default function InstagramFeed() {
           <div className="flex gap-4 sm:gap-6 overflow-x-auto pb-4 scrollbar-none">
             {highlights.map((hl, i) => (
               <div key={i} className="flex flex-col items-center space-y-1.5 shrink-0 select-none cursor-pointer group">
-                <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-full p-[2px] bg-white border border-rose-gold/40 group-hover:border-rose-mauve transition-colors duration-300 overflow-hidden">
-                  <img
-                    src={hl.image}
-                    alt={hl.title}
-                    className="w-full h-full object-cover rounded-full group-hover:scale-105 transition-transform duration-300"
-                  />
+                <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-full p-[2px] bg-white border border-rose-gold/40 group-hover:border-rose-mauve transition-colors duration-300 flex items-center justify-center">
+                  <div className="w-full h-full rounded-full border border-white bg-blush/60 flex items-center justify-center group-hover:bg-rose-mauve/10 transition-colors duration-300">
+                    {hl.icon}
+                  </div>
                 </div>
                 <span className="font-body text-[10px] sm:text-xs font-semibold text-plum-black/80 max-w-[70px] truncate text-center">
                   {hl.title}
