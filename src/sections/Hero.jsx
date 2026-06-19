@@ -1,6 +1,6 @@
 import React from 'react'
 import { motion } from 'framer-motion'
-import { ArrowRight, Sparkles } from 'lucide-react'
+import { ArrowRight, Sparkles, Phone } from 'lucide-react'
 
 export default function Hero() {
   // Generate random particles for the floating glitter background
