@@ -36,13 +36,13 @@ export default function Navbar() {
         <div className="flex items-center justify-between h-16">
           {/* Logo Brand Lockup */}
           <a href="#home" className="flex items-center space-x-2 group">
-            <Heart className="h-6 w-6 text-rose-mauve animate-pulse" />
+            <Heart className="hidden sm:block h-6 w-6 text-rose-mauve animate-pulse" />
             <div className="flex flex-col">
-              <span className="font-heading text-2xl sm:text-3xl font-semibold tracking-wide text-plum-black group-hover:text-rose-mauve transition-colors duration-300 relative">
+              <span className="font-heading text-xl sm:text-3xl font-semibold tracking-wide text-plum-black group-hover:text-rose-mauve transition-colors duration-300 relative whitespace-nowrap">
                 Chhavi Makeover
                 <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-rose-gold transition-all duration-300 group-hover:w-full"></span>
               </span>
-              <span className="text-[10px] tracking-widest text-rose-gold font-medium -mt-1 uppercase">
+              <span className="text-[10px] tracking-widest text-rose-gold font-medium -mt-1 uppercase whitespace-nowrap">
                 Bridal & Beauty Studio
               </span>
             </div>
