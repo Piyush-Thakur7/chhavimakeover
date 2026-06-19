@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+@theme {
+  --color-blush: #FDF6F3;
+  --color-rose-mauve: #B5667A;
+  --color-rose-gold: #C9A582;
+  --color-deep-berry: #8C2F45;
+  --color-plum-black: #2B1F22;
+  
+  --font-heading: "Cormorant Garamond", Georgia, serif;
+  --font-body: Poppins, sans-serif;
+  --font-accent: Allura, cursive;
+
+  --shadow-rose-glow: 0 0 15px rgba(181, 102, 122, 0.3);
+  --shadow-gold-glow: 0 0 15px rgba(201, 165, 130, 0.3);
+  --shadow-gold-glow-lg: 0 0 25px rgba(201, 165, 130, 0.55);
+}
+
+@layer base {
+  body {
+    @apply bg-blush text-plum-black font-body;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading text-plum-black;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FDF6F3;
+}
+::-webkit-scrollbar-thumb {
+  background: #B5667A;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #8C2F45;
+}
+
+/* Shimmer Sweep Animation */
+@keyframes shimmer-sweep {
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+.animate-shimmer {
+  background: linear-gradient(
+    to right,
+    #B5667A 20%,
+    #C9A582 40%,
+    #8C2F45 60%,
+    #B5667A 80%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: shimmer-sweep 5s linear infinite;
+}
+
+/* Glitter / Sparkle float animation */
+@keyframes float-sparkle {
+  0% {
+    transform: translateY(100vh) translateX(0) scale(1) rotate(0deg);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.8;
+  }
+  80% {
+    opacity: 0.8;
+  }
+  100% {
+    transform: translateY(-10vh) translateX(50px) scale(0.2) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+.sparkle-particle {
+  position: absolute;
+  background: radial-gradient(circle, rgba(201, 165, 130, 0.9) 0%, rgba(201, 165, 130, 0) 70%);
+  border-radius: 50%;
+  pointer-events: none;
+  animation: float-sparkle 12s infinite linear;
+}
+
+/* Card Rose Gold glow on hover */
+.hover-gold-glow {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.hover-gold-glow:hover {
+  box-shadow: 0 10px 30px -5px rgba(201, 165, 130, 0.45);
+  transform: translateY(-4px);
+}
